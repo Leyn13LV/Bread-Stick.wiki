@@ -1,51 +1,56 @@
 # 🥖 Bread Stick Mod Wiki
- 
-Bienvenue sur le wiki officiel du mod **Bread Stick** ! 🍞
- 
-## 📚 Navigation Rapide
- 
-- **[[Getting Started|Getting-Started]]** - Installation et configuration
-- **[[Items & Recipes|Items-&-Recipes]]** - Liste complète des items et recettes
-- **[[Crafting Guide|Crafting-Guide]]** - Guide détaillé de crafting
-- **[[FAQ|FAQ]]** - Questions fréquemment posées
-- **[[Credits|Credits]]** - Crédits et remerciements
+
+Welcome to the official wiki for **Bread Stick Mod**! 🍞
+
+## 📚 Quick Navigation
+
+- **[[Getting Started|Getting-Started]]** - Installation & setup
+- **[[Items & Recipes|Items-&-Recipes]]** - Complete item & recipe list
+- **[[Crafting Guide|Crafting-Guide]]** - Detailed crafting guide
+- **[[FAQ|FAQ]]** - Frequently asked questions
+- **[[Credits|Credits]]** - Credits & acknowledgments
+
 ---
- 
-## 🎮 À Propos
- 
-Bread Stick est un mod Minecraft Forge qui ajoute une variété de nouveaux pains et bâtons de pain à votre monde. Parfait pour les joueurs qui veulent diversifier leurs options de nourriture en survie !
- 
-### ⚡ Caractéristiques Principales
- 
-- ✅ Nouveaux types de pain et bâtons
-- ✅ Recettes de crafting créatives
-- ✅ Compatible Forge
-- ✅ Support multijoueur
-- ✅ Facile à installer
+
+## 🎮 About
+
+Bread Stick is a Minecraft Forge mod that adds a variety of new breads and breadsticks to your world. Perfect for players who want to diversify their survival food options!
+
+### ⚡ Key Features
+
+- ✅ New bread and breadstick varieties
+- ✅ Creative crafting recipes
+- ✅ Forge compatible
+- ✅ Multiplayer support
+- ✅ Easy to install
+
 ---
- 
-## 📦 Installation Rapide
- 
-1. Télécharge la dernière version depuis [Modrinth](#)
-2. Mets le fichier .jar dans ton dossier `mods`
-3. Lance Minecraft avec le profil Forge
-4. Enjoy ! 🎉
-Pour plus de détails → **[[Getting Started|Getting-Started]]**
- 
+
+## 📦 Quick Install
+
+1. Download the latest version from [[Modrinth](https://modrinth.com/mod/bread-stick)](#)
+2. Put the `.jar` file in your `mods` folder
+3. Launch Minecraft with the Forge profile
+4. Enjoy! 🎉
+
+For detailed steps → **[[Getting Started|Getting-Started]]**
+
 ---
- 
-## 🔗 Liens Utiles
- 
-- **Modrinth:** [Bread Stick Mod](#)
-- **GitHub:** [Bread Stick Repository](#)
-- **Discord:** [Support Server](#) *(https://discord.gg/WeEM7F4RjF)*
+
+## 🔗 Useful Links
+
+- **Modrinth:** [[Bread Stick Mod](https://modrinth.com/mod/bread-stick)](#)
+- **GitHub:** [[Bread Stick Repository](https://github.com/Leyn13LV/Bread-Stick/)](#)
+- **Discord:** [[Support Server](https://discord.gg/WeEM7F4RjF)](#) *(optional)*
+
 ---
- 
+
 ## 💡 Tips & Tricks
- 
-- 💬 Besoin d'aide ? Consulte la **[[FAQ|FAQ]]**
-- 🐛 Trouvé un bug ? Signale-le sur GitHub
-- 💪 Envie de contribuer ? Les PRs sont bienvenues !
+
+- 💬 Need help? Check the **[[FAQ|FAQ]]**
+- 🐛 Found a bug? Report it on GitHub
+- 💪 Want to contribute? Pull requests are welcome!
+
 ---
- 
-*Dernière mise à jour: [05/09/2026]*
+
+*Last updated: [05/09/2026]*
